@@ -33,7 +33,7 @@
  records.set('bnp',{name:'INNOVERSITÉ Hackathon',brand:'BNP Paribas',note:'Certificate of participation · Bengaluru, 20–21 September 2025'});
  $('#cr-quick').innerHTML=picks.map(p=>proof(p.key,p.short)).join('');
  $('#highlights').innerHTML=picks.map(p=>`<article class="spotlight cr-${p.key}">
- <button class="showcase" data-proof="${p.key}" aria-haspopup="dialog" aria-label="View ${p.short} certificate"><img loading="lazy" src="proof/${p.key==='oracle25'?'oracle-badge.webp':p.key+'.jpg'}" alt=""><span aria-hidden="true">↗</span></button>
+ <button class="showcase" data-proof="${p.key}" aria-haspopup="dialog" aria-label="View ${p.short} certificate"><img loading="lazy" src="./${p.key==='oracle25'?'oracle-badge.webp':p.key+'.jpg'}" alt=""><span aria-hidden="true">↗</span></button>
  <div class="cr-copy"><div class="eyebrow">${p.brand}</div><h3>${p.name}</h3><p>${p.summary}</p>
  <div class="cr-actions">${p.key==='icscn'?`<a href="${paper}" target="_blank" rel="noopener" class="proof-link">Read paper ↗</a>`:''}${proof(p.key,p.key==='icscn'?'Presentation certificate':'View certificate')}</div></div></article>`).join('');
  const nav=$('#cr-filters'),list=$('#cr-list');
@@ -62,8 +62,8 @@
   $('#proof-by').textContent=record.brand;
   $('#proof-note').textContent=record.note+(['spax','commbattle','vault'].includes(key)?' · Personal identifiers hidden in this copy.':'');
   img.alt=record.brand+' — '+record.name+' certificate for Shaik Nadeem Ur Rahiman';
-  img.src='proof/'+key+'.jpg';
-  pdf.href='proof/'+key+'.pdf';
+  img.src='./'+key+'.jpg';
+  pdf.href='./'+key+'.pdf';
   extra.hidden=!['icscn','wadhwani'].includes(key);
   if(key==='icscn'){
    extra.href=paper;extra.textContent='Read IEEE paper ↗';extra.target='_blank';extra.rel='noopener'
