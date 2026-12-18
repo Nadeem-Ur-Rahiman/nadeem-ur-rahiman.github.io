@@ -117,3 +117,29 @@
 #invite #tz{white-space:pre-line;line-height:1.45;color:#ffbf96}
 #contact .social{margin-top:37px}
 @media(max-width:480px){#contact .end{padding-bottom:max(24svh,140px)}}
+
+/* Invitation composer */
+#invite .mail-actions{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:18px}
+#invite .mail-actions button{padding:0 8px;gap:7px}
+#invite .mail-actions svg,#app-draft svg{width:13px;height:13px}
+#app-draft svg{vertical-align:-1px;margin-left:4px}
+#invite .draft-tools{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin:5px 0 0}
+#invite .draft-tools button{min-height:44px;font-size:14px;color:#d4dfed;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#647088}
+#invite .draft-tools button:hover{color:#ffbf96;text-decoration-color:currentColor}
+#invite .destination{margin:4px 0;color:#aebed0}
+#invite-email{color:#e5edfa;user-select:all}
+#invite-status{line-height:1.45}
+#draft-preview{margin-top:14px;padding:16px;font-size:15px;border:1px solid #ffffff30;border-radius:12px;background:#060c15;overflow-wrap:anywhere}
+#invite #draft-body{white-space:pre-line;font-size:14px;line-height:1.5;color:#d0d9e7;margin-top:12px}
+#invite textarea{margin-top:14px;resize:vertical}
+@media(max-width:430px){
+ #invite .draft-tools{column-gap:5px}
+ #invite .draft-tools button{font-size:13px;letter-spacing:-.025em}
+ #invite .mail-actions button{font-size:14px}
+}
+@media(max-width:365px){
+ #invite .draft-tools{column-gap:4px}
+ #invite .draft-tools button{font-size:12px}
+ #app-draft svg{display:none}
+ #invite .mail-actions{grid-template-columns:1fr}
+}

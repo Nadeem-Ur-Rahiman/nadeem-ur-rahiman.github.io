@@ -1,8 +1,8 @@
 Shaik Nadeem Ur Rahiman | Credentials edition V7
 
-Keep the proof folder beside index.html. Extract the entire archive and open index.html in Chrome, Edge, Firefox or Safari. To host a copy, put index.html at the site root with the other assets. The site is static and requires no build step.
+Keep certificate images and PDFs beside index.html. Extract the entire archive and open index.html in Chrome, Edge, Firefox or Safari. To host a copy, put index.html at the site root with the other assets. The site is static and requires no build step.
 
-Select 30-second overview for the recruiter brief, three project shortcuts, the PDF résumé and an interview request. Proposing a time prepares a draft in the visitor’s email app. Copy invitation works as an alternative. Only sending that email requests an interview. The site has no calendar integration and does not save or reserve time slots.
+Select 30-second overview for the recruiter brief, three project shortcuts, the PDF résumé and an interview request. Visitors can preview an invitation, open a draft in Gmail, Outlook on the web or their email app, or copy the invitation. Webmail may require sign-in. Only sending that email requests an interview. The site has no calendar integration and does not save or reserve time slots.
 
 Open any case study and select a diagram node or Next to explore the system. The flow shows the main components or research stages. The Recognition section has expandable details and links to related projects. The contact section repeats the interview and résumé actions.
 
